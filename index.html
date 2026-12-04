@@ -1,71 +1,8 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171322">
-<meta name="description" content="FurrCompany — небольшая студия приложений. Furry Launcher и будущие проекты.">
-<title>FurrCompany — приложения с пушистым характером</title>
-<style>
-:root{--bg:#100e18;--panel:#1b1827;--panel2:#242033;--text:#f7f2ff;--muted:#b9afca;--pink:#dca9ff;--blue:#9cbcff;--line:#ffffff18}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#54336d55,transparent 38%),radial-gradient(ellipse at 90% 12%,#314b8050,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
-header{position:sticky;top:0;z-index:5;background:#100e18d9;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.3px;font-size:1.2rem}.brand span{color:var(--pink)}.links{display:flex;gap:22px;color:var(--muted);font-size:.94rem}.links a:hover{color:white}
-.hero{padding:90px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.eyebrow{color:var(--pink);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
-h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.02;margin:14px 0 20px;letter-spacing:-2px}.gradient{background:linear-gradient(100deg,#e6b7ff,#a9c8ff);color:transparent;background-clip:text}.lead{color:var(--muted);font-size:1.12rem;max-width:600px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:14px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(110deg,#bd8ee8,#849fe7);color:#171322;border:0}.secondary{background:#ffffff0a}
-.island-art{min-height:250px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,#ffffff13,#ffffff04);display:grid;place-items:center;box-shadow:0 25px 90px #0005}.capsule{width:210px;height:55px;background:#050507;border-radius:40px;box-shadow:0 0 0 1px #ffffff20,0 0 50px #bd8ee855;display:flex;align-items:center;justify-content:center;gap:10px}.dot{width:8px;height:8px;background:#9ed6ff;border-radius:50%;box-shadow:0 0 12px #9ed6ff}.capsule small{color:#ddd;font-size:.75rem}
-section{padding:52px 0}h2{font-size:2rem;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 25px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(145deg,#ffffff0d,#ffffff05);border:1px solid var(--line);border-radius:23px;padding:24px}.card-top{display:flex;align-items:center;gap:15px}.icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.8rem;background:linear-gradient(145deg,#b889df44,#7c9de944);border:1px solid #ffffff18}.card h3{margin:0;font-size:1.3rem}.tag{font-size:.75rem;color:#e8caff;background:#b77de52b;border:1px solid #d7a7ff40;padding:4px 9px;border-radius:30px;display:inline-block;margin-top:5px}.card p{color:var(--muted)}.meta{display:flex;gap:8px;flex-wrap:wrap;color:#d5cbe3;font-size:.84rem}.meta span{background:#ffffff0a;padding:5px 9px;border-radius:9px}.card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.news article{padding:19px;border-radius:18px;background:#ffffff09;border:1px solid var(--line)}.date{font-size:.78rem;color:var(--pink)}.news h3{margin:8px 0}.news p{color:var(--muted);font-size:.93rem}
-.telegram{padding:30px;border-radius:25px;background:linear-gradient(110deg,#6d4c91aa,#45658baa);border:1px solid #ffffff25;display:flex;align-items:center;justify-content:space-between;gap:20px}.telegram p{color:#eee;margin:5px 0 0}
-footer{padding:35px 0;color:var(--muted);border-top:1px solid var(--line);margin-top:35px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 40px}.island-art{min-height:180px}.grid,.news{grid-template-columns:1fr}.links{gap:12px;font-size:.82rem}.links a:nth-child(2){display:none}.telegram{align-items:flex-start;flex-direction:column}nav{height:62px}}
-</style>
-</head>
-<body>
-<header><div class="wrap"><nav>
-<a class="brand" href="#home">🐾 <span>Furr</span>Company</a>
-<div class="links"><a href="#apps">Приложения</a><a href="#news">Новости</a><a href="#about">О нас</a><a href="#telegram">Telegram</a></div>
-</nav></div></header>
-<main class="wrap">
-<section class="hero" id="home">
-<div><div class="eyebrow">Independent app studio</div>
-<h1>Технологии<br><span class="gradient">с пушистым характером.</span></h1>
-<p class="lead">FurrCompany — место, где рождаются наши Android-приложения. Изучай проекты, следи за обновлениями и скачивай релизы.</p>
-<div class="actions"><a class="btn primary" href="#apps">Смотреть приложения</a><a class="btn secondary" href="https://t.me/FurryLauncher" target="_blank" rel="noopener">Наш Telegram ↗</a></div>
-</div>
-<div class="island-art" aria-label="Декоративная иллюстрация островка"><div class="capsule"><span class="dot"></span><small>FurrCompany</small></div></div>
-</section>
-
-<section id="apps"><h2>Наши приложения</h2><p class="sub">Текущие проекты и то, что появится в будущем.</p>
-<div class="grid">
-<article class="card">
-<div class="card-top"><div class="icon">🐾</div><div><h3>Furry Launcher</h3><span class="tag">BETA · 0.2</span></div></div>
-<p>Android-лаунчер с furry-атмосферой и возможностями персонализации. Проект развивается — следи за новыми сборками.</p>
-<div class="meta"><span>Android</span><span>Beta 0.2</span><span>В разработке</span></div>
-<div class="card-actions"><a class="btn primary" href="https://github.com/FazzzyFURRY/Furry-Launcher/releases" target="_blank" rel="noopener">Скачать APK</a><a class="btn secondary" href="https://github.com/FazzzyFURRY/Furry-Launcher" target="_blank" rel="noopener">GitHub ↗</a></div>
-</article>
-<article class="card">
-<div class="card-top"><div class="icon">🏝️</div><div><h3>Furry Island</h3><span class="tag">СКОРО · В ПЛАНАХ</span></div></div>
-<p>Собственный Dynamic Island для Android. В планах: музыка, звонки, низкий заряд, фонарик, таймер и секундомер.</p>
-<div class="meta"><span>Android</span><span>Ещё не выпущен</span></div>
-<div class="card-actions"><span class="btn secondary" aria-disabled="true">Появится позже</span></div>
-</article>
-</div>
-</section>
-
-<section id="news"><h2>Новости</h2><p class="sub">Что происходит в FurrCompany.</p>
-<div class="news">
-<article><div class="date">04.12.2026 · АНОНС</div><h3>FurrCompany начинает работу</h3><p>Готовим площадку, где будут собраны наши приложения, релизы и новости разработки.</p></article>
-<article><div class="date">04.12.2026 · РАЗРАБОТКА</div><h3>Furry Island запланирован</h3><p>Проект Dynamic Island для Android находится в планах. Подробности и сроки объявим позднее.</p></article>
-<article><div class="date">BETA · 0.2</div><h3>Furry Launcher</h3><p>Текущая указанная версия проекта — Beta 0.2. Следи за GitHub, чтобы не пропустить релизы.</p></article>
-</div>
-</section>
-
-<section id="about"><h2>О FurrCompany</h2><p class="lead">Небольшая независимая студия, которая экспериментирует с идеями и создаёт собственные приложения. Здесь будут появляться новые проекты, обновления и заметки о процессе разработки.</p></section>
-
-<section id="telegram"><div class="telegram"><div><h2>Будь на связи! ✈️</h2><p>Новости, обновления и объявления о новых версиях — в нашем Telegram-канале.</p></div><a class="btn primary" href="https://t.me/FurryLauncher" target="_blank" rel="noopener">Подписаться на Telegram ↗</a></div></section>
-</main>
-<footer><div class="wrap foot"><span>© 2026 FurrCompany</span><span>Technology with a touch of fluff. 🐾</span><span><a href="https://github.com/FazzzyFURRY/Furry-Launcher">GitHub</a> · <a href="https://t.me/FurryLauncher">Telegram</a></span></div></footer>
-</body></html>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FurrCompany — приложения с пушистым характером"><title>Главная · FurrCompany</title><link rel="stylesheet" href="assets/style.css"><script defer src="assets/site.js"></script></head><body><header><div class="wrap"><nav><a class="brand" href="index.html"><span class="brand-mark">🐾</span> <span class="brand-name">FurrCompany</span></a><div class="navlinks"><a href="index.html">Главная</a><a href="index.html#apps">Приложения</a><a href="news.html">Новости</a><a href="index.html#about">О нас</a><a href="https://t.me/FurryLauncher" target="_blank" rel="noopener">Telegram ↗</a></div><div class="nav-actions"><button class="theme-btn" data-theme-toggle>☀️ Светлая тема</button><button class="menu-btn" data-menu-toggle>☰</button></div></nav></div></header><main class="wrap">
+<section class="hero"><div><div class="eyebrow">Independent app studio</div><h1>Технологии<br><span class="gradient">с пушистым характером.</span></h1><p class="lead">FurrCompany — место, где рождаются наши Android-приложения. Изучай проекты, следи за обновлениями и скачивай релизы.</p><div class="actions"><a class="btn primary" href="#apps">Смотреть приложения</a><a class="btn secondary" href="https://t.me/FurryLauncher">Наш Telegram ↗</a></div></div><div class="hero-art"><div class="island"><i></i><span>FurrCompany</span></div></div></section>
+<section id="apps"><h2>Наши приложения</h2><p class="sub">Поиск по каталогу и страницы проектов.</p><div class="search-row"><input class="search" data-app-search placeholder="🔎 Поиск приложений..." aria-label="Поиск приложений"><span class="count" data-app-count></span></div><div class="grid">
+<article class="card" data-app-card data-published="true"><div class="card-head"><div class="app-icon">🐾</div><div><h3>Furry Launcher</h3><span class="tag">BETA · <span data-latest-release>Beta 0.2</span></span></div></div><p>Android-лаунчер с furry-атмосферой и возможностями персонализации.</p><div class="meta"><span>Android</span><span>Опубликовано</span></div><div class="card-actions"><a class="btn primary" href="furry-launcher.html">Подробнее</a><a class="btn secondary" data-download-link href="https://github.com/FazzzyFURRY/Furry-Launcher/releases">Скачать APK</a></div></article>
+<article class="card" data-app-card data-published="false"><div class="card-head"><div class="app-icon">🏝️</div><div><h3>Furry Island</h3><span class="tag">СКОРО · В ПЛАНАХ</span></div></div><p>Собственный Dynamic Island для Android. Проект пока планируется и ещё не выпущен.</p><div class="meta"><span>Android</span><span>Не опубликовано</span></div><div class="card-actions"><a class="btn secondary" href="furry-island.html">О проекте</a></div></article></div><div class="empty" data-empty>Ничего не найдено. Попробуй другое название.</div></section>
+<section><h2>Обновления проектов</h2><div class="news-grid"><article class="news-card"><div class="date">BETA · 0.2</div><h3>Furry Launcher</h3><p>Последняя версия автоматически проверяется через GitHub Releases.</p><a href="furry-launcher.html">История версий →</a></article><article class="news-card"><div class="date">В ПЛАНАХ</div><h3>Furry Island</h3><p>Идея отдельного Dynamic Island для Android находится на этапе планирования.</p><a href="furry-island.html">О проекте →</a></article><article class="news-card"><div class="date">НОВОСТИ</div><h3>Новости студии</h3><p>Читайте заметки о проектах и планах FurrCompany.</p><a href="news.html">Все новости →</a></article></div></section>
+<section id="about"><h2>О FurrCompany</h2><p class="lead">Небольшая независимая студия, которая экспериментирует с идеями и создаёт собственные приложения.</p><p class="lead">Опубликовано приложений: <strong data-published-count>1</strong> · В планах: 1</p></section><section><div class="telegram"><div><h2>Будь на связи! ✈️</h2><p>Новости и объявления о новых версиях — в нашем Telegram.</p></div><a class="btn primary" href="https://t.me/FurryLauncher">Подписаться ↗</a></div></section>
+</main><footer><div class="wrap foot"><span>© 2026 FurrCompany</span><span>Technology with a touch of fluff. 🐾</span><span><a href="https://github.com/FazzzyFURRY/Furry-Launcher">GitHub</a> · <a href="https://t.me/FurryLauncher">Telegram</a></span></div></footer></body></html>
